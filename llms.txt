@@ -1,0 +1,12 @@
+# multilingual-hop
+
+> Multilingual multi-hop RAG framework implementing DaPT's dual-path question decomposition and bilingual retrieval.
+
+## Docs
+
+- [README](README.md): Overview, install, usage, API reference
+- [SPEC](SPEC.md): Original requirements and design
+- [multilingual_hop.py](multilingual_hop.py): All source code — data classes (Language, SubQuestion, RetrievedPassage, SubAnswer, HopResult), protocols (Translator, QuestionDecomposer, PassageRetriever, AnswerGenerator), default implementations (DefaultTranslator, KeywordDecomposer, InMemoryRetriever, ExtractiveAnswerGenerator), graph utilities (merge_sub_question_graphs, topological_sort), and the core MultilingualHopPipeline
+- [test_multilingual_hop.py](test_multilingual_hop.py): Pytest suite covering sub-questions, tokenizer, translator, decomposer, retriever, answer generator, graph merging, topological sort, passage merging, confidence scoring, full pipeline integration, and factory function
+- [Makefile](Makefile): Build targets — make test, make lint
+- [pyproject.toml](pyproject.toml): Project metadata and build configuration
